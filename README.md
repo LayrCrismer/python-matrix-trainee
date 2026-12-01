@@ -34,6 +34,11 @@ Python-библиотека для асинхронной загрузки кв�
 
 ## Как запустить и проверить
 
+### Быстрый запуск одной командой
+```bash
+git clone https://github.com && cd python-matrix-trainee && pip install httpx pytest pytest-asyncio && pytest
+```
+
 ### 1. Клонирование репозитория
 ```bash
 git clone https://github.com/LayrCrismer/python-matrix-trainee.git
